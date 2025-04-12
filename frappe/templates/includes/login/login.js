@@ -122,36 +122,7 @@ return false;
 	// });
 
 
-// Custom code 
-// $(".form-login-with-email-link").on("submit", function (event) {
-// 	event.preventDefault();
-// 	var args = {};
-// 	args.email = $("#login_with_email_link_email").val().trim();
 
-// 	if (!args.email) {
-// 		login.set_status({{ _("Valid Login id required.") | tojson | safe }}, 'red');
-// return false;
-// 		}
-
-// frappe.call({
-// 	type: "POST",
-// 	method: "frappe.api.send_to_kafka.send_to_kafka",
-// 	args: args,
-// 	callback: function (r) {
-// 		if (r.message.status === "success") {
-// 			login.set_status({{ _("Login link sent to Kafka") | tojson | safe }}, 'blue');
-// $("#login_with_email_link_email").val("");
-// 				} else {
-// 	login.set_status({{ _("Failed to send login link") | tojson | safe }}, 'red');
-// 				}
-// 			},
-// error: function(r) {
-// 	login.set_status({{ _("Something went wrong") | tojson | safe }}, 'red');
-// 			}
-// 		});
-
-// return false;
-// 	});
 
 
 // $(".form-login-with-email-link").on("submit", function (event) {
